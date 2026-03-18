@@ -1,0 +1,33 @@
+notepad data\raw\test_procurement.txt
+```
+
+3. Paste this content:
+```
+PUBLIC PROCUREMENT ACT - TEST DOCUMENT
+
+Section 1: Introduction
+This is a test document for the Nepal Legal RAG system. 
+The purpose is to verify document processing and retrieval.
+
+Section 2: Procurement Methods
+There are three main procurement methods:
+- Open Bidding: Used for high-value contracts
+- Limited Bidding: Used for specialized requirements  
+- Direct Procurement: Used for emergency situations
+
+Section 3: Threshold Values
+Procurement thresholds are defined as follows:
+- Goods: NPR 500,000 for open bidding
+- Works: NPR 1,000,000 for open bidding
+- Services: NPR 300,000 for open bidding
+
+Section 4: Evaluation Criteria
+Bids are evaluated based on:
+1. Technical qualification
+2. Financial proposal
+3. Past performance
+4. Compliance with specifications
+
+Section 5: Appeal Process
+Bidders can appeal procurement decisions within 7 days.
+Appeals must be submitted to the Procurement Committee.
